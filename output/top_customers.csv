@@ -1,0 +1,6 @@
+customer_id,customer_name,total_spent,total_orders,loyalty_segment
+C008,Neha Kapoor,9500.0,2,GOLD
+C013,Ajay Singh,7700.0,2,GOLD
+C004,Meena Patel,6200.0,2,GOLD
+C010,Sneha Iyer,5700.0,2,GOLD
+C014,Deepa Menon,4300.0,2,SILVER
